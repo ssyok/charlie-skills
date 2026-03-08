@@ -43,7 +43,7 @@ Charlie Skills 是一个开源项目，旨在收集和分享高质量的 Claude 
 cd ~/.claude/skills
 git clone https://github.com/yourusername/charlie-skills.git
 cd charlie-skills
-./install-all.sh  # 如果有安装脚本
+./install-all.sh  # 暂无
 ```
 
 ## 技能详情
@@ -63,7 +63,7 @@ cd charlie-skills
 **科学原理：**
 - 人体热调节机制
 - 环境变量影响（温度、湿度、风速）
-- 材料科学（合成纤维、纯羊毛、棉质陷阱）
+- 材料科学（合成纤维、纯羊毛、棉质）
 - 三层穿衣系统（基底层、中间层、外壳层）
 
 ## 贡献指南
@@ -106,8 +106,8 @@ cd charlie-skills
 
 ## 联系方式
 
-- GitHub: [yourusername](https://github.com/yourusername)
-- 问题反馈: [Issues](https://github.com/yourusername/charlie-skills/issues)
+- GitHub: [ssyok](https://github.com/ssyok)
+- 问题反馈: [Issues](https://github.com/ssyok/charlie-skills/issues)
 
 ## 更新日志
 
